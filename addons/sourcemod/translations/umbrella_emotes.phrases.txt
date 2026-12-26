@@ -1,0 +1,818 @@
+"Phrases"
+{
+	"Prefix"
+	{
+		"en"	"{green}[Emotes]{default}"
+	}
+	"Disabled"
+	{
+		"en"	"Dances are turned off."
+	}
+	"Not on this map"
+	{
+		"en"	"You cannot dance on this map."
+	}
+	"Not now"
+	{
+		"en"	"You can only dance during freeze time or after the round ends."
+	}
+	"Must be alive"
+	{
+		"en"	"You must be alive to dance."
+	}
+	"Cooldown"
+	{
+		"#format"	"{1:d}"
+		"en"	"Wait {green}{1}{default} seconds to dance again."
+	}
+	"Must stand up"
+	{
+		"en"	"Stand up to dance."
+	}
+	"Must be on ground"
+	{
+		"en"	"You must be standing on the ground to dance."
+	}
+	"Cannot move"
+	{
+		"en"	"You cannot dance while you are held in place."
+	}
+	"Bomb in use"
+	{
+		"en"	"You cannot dance while planting or defusing the bomb."
+	}
+	"Blocked"
+	{
+		"en"	"You cannot dance right now."
+	}
+	"Failed"
+	{
+		"en"	"The dance could not start."
+	}
+	"No access"
+	{
+		"en"	"You do not have access to the dances."
+	}
+	"No match"
+	{
+		"en"	"No dance has that name."
+	}
+	"Several matches"
+	{
+		"en"	"Several dances match"
+	}
+	"Menu title"
+	{
+		"en"	"Dances and gestures"
+	}
+	"Random gesture"
+	{
+		"en"	"Random gesture"
+	}
+	"Random dance"
+	{
+		"en"	"Random dance"
+	}
+	"Gestures"
+	{
+		"en"	"Gestures"
+	}
+	"Dances"
+	{
+		"en"	"Dances"
+	}
+	"Mute music"
+	{
+		"en"	"Mute the music"
+	}
+	"Unmute music"
+	{
+		"en"	"Turn the music on"
+	}
+	"Music muted"
+	{
+		"en"	"You will not hear the music of the dances."
+	}
+	"Music unmuted"
+	{
+		"en"	"You will hear the music of the dances."
+	}
+	"Set usage"
+	{
+		"en"	"Usage: sm_setemote <#userid|name> [dance name or number]"
+	}
+	"Invalid number"
+	{
+		"#format"	"{1:d}"
+		"en"	"The number must be between 1 and {1}."
+	}
+	"Set emote"
+	{
+		"#format"	"{1:t}"
+		"en"	"Made {1} dance."
+	}
+	"Make dance"
+	{
+		"en"	"Make a player dance"
+	}
+	"Finger Guns"
+	{
+		"en"	"Finger Guns"
+	}
+	"Come To Me"
+	{
+		"en"	"Come To Me"
+	}
+	"Thumbs Down"
+	{
+		"en"	"Thumbs Down"
+	}
+	"Thumbs Up"
+	{
+		"en"	"Thumbs Up"
+	}
+	"Celebration"
+	{
+		"en"	"Celebration"
+	}
+	"Blow Kiss"
+	{
+		"en"	"Blow Kiss"
+	}
+	"Calculated"
+	{
+		"en"	"Calculated"
+	}
+	"Confused"
+	{
+		"en"	"Confused"
+	}
+	"Chug"
+	{
+		"en"	"Chug"
+	}
+	"Cry"
+	{
+		"en"	"Cry"
+	}
+	"Dust Off Hands"
+	{
+		"en"	"Dust Off Hands"
+	}
+	"Shake It Up 2"
+	{
+		"en"	"Shake It Up 2"
+	}
+	"Facepalm"
+	{
+		"en"	"Facepalm"
+	}
+	"On the Hook"
+	{
+		"en"	"On the Hook"
+	}
+	"Flex"
+	{
+		"en"	"Flex"
+	}
+	"Golf Clap"
+	{
+		"en"	"Golf Clap"
+	}
+	"Hand Signals"
+	{
+		"en"	"Hand Signals"
+	}
+	"Click!"
+	{
+		"en"	"Click!"
+	}
+	"Hot Stuff"
+	{
+		"en"	"Hot Stuff"
+	}
+	"Breaking Point"
+	{
+		"en"	"Breaking Point"
+	}
+	"True Love"
+	{
+		"en"	"True Love"
+	}
+	"Kung-Fu Salute"
+	{
+		"en"	"Kung-Fu Salute"
+	}
+	"Laugh"
+	{
+		"en"	"Laugh"
+	}
+	"Luchador"
+	{
+		"en"	"Luchador"
+	}
+	"Make it Rain"
+	{
+		"en"	"Make it Rain"
+	}
+	"Not Today"
+	{
+		"en"	"Not Today"
+	}
+	"Paper"
+	{
+		"en"	"Paper"
+	}
+	"Rock"
+	{
+		"en"	"Rock"
+	}
+	"Scissors"
+	{
+		"en"	"Scissors"
+	}
+	"Salt"
+	{
+		"en"	"Salt"
+	}
+	"Salute"
+	{
+		"en"	"Salute"
+	}
+	"Drive Car"
+	{
+		"en"	"Drive Car"
+	}
+	"Snap"
+	{
+		"en"	"Snap"
+	}
+	"Stage Bow"
+	{
+		"en"	"Stage Bow"
+	}
+	"Salute 2"
+	{
+		"en"	"Salute 2"
+	}
+	"Yeet"
+	{
+		"en"	"Yeet"
+	}
+	"Dance Moves"
+	{
+		"en"	"Dance Moves"
+	}
+	"Orange Justice"
+	{
+		"en"	"Orange Justice"
+	}
+	"Rambunctious"
+	{
+		"en"	"Rambunctious"
+	}
+	"Electro Shuffle"
+	{
+		"en"	"Electro Shuffle"
+	}
+	"Aerobic"
+	{
+		"en"	"Aerobic"
+	}
+	"Bendy"
+	{
+		"en"	"Bendy"
+	}
+	"Best Mates"
+	{
+		"en"	"Best Mates"
+	}
+	"Boogie"
+	{
+		"en"	"Boogie"
+	}
+	"Capoeira"
+	{
+		"en"	"Capoeira"
+	}
+	"Flapper"
+	{
+		"en"	"Flapper"
+	}
+	"Chicken"
+	{
+		"en"	"Chicken"
+	}
+	"Boneless"
+	{
+		"en"	"Boneless"
+	}
+	"Hype"
+	{
+		"en"	"Hype"
+	}
+	"Shake It Up"
+	{
+		"en"	"Shake It Up"
+	}
+	"Disco Fever"
+	{
+		"en"	"Disco Fever"
+	}
+	"Disco Fever 2"
+	{
+		"en"	"Disco Fever 2"
+	}
+	"The Worm"
+	{
+		"en"	"The Worm"
+	}
+	"Take The L"
+	{
+		"en"	"Take The L"
+	}
+	"BreakDance"
+	{
+		"en"	"BreakDance"
+	}
+	"Pump"
+	{
+		"en"	"Pump"
+	}
+	"Ride The Pony"
+	{
+		"en"	"Ride The Pony"
+	}
+	"Dab"
+	{
+		"en"	"Dab"
+	}
+	"Eastern Bloc"
+	{
+		"en"	"Eastern Bloc"
+	}
+	"Dream Feet"
+	{
+		"en"	"Dream Feet"
+	}
+	"Floss"
+	{
+		"en"	"Floss"
+	}
+	"Flippin Sexy"
+	{
+		"en"	"Flippin Sexy"
+	}
+	"Fresh"
+	{
+		"en"	"Fresh"
+	}
+	"Grefg"
+	{
+		"en"	"Grefg"
+	}
+	"Guitar"
+	{
+		"en"	"Guitar"
+	}
+	"Shuffle"
+	{
+		"en"	"Shuffle"
+	}
+	"Hip Hop"
+	{
+		"en"	"Hip Hop"
+	}
+	"Hula Hop"
+	{
+		"en"	"Hula Hop"
+	}
+	"Infinite Dab"
+	{
+		"en"	"Infinite Dab"
+	}
+	"Intensity"
+	{
+		"en"	"Intensity"
+	}
+	"Turkish Dabke"
+	{
+		"en"	"Turkish Dabke"
+	}
+	"Eagle"
+	{
+		"en"	"Eagle"
+	}
+	"True Heart"
+	{
+		"en"	"True Heart"
+	}
+	"Living Large"
+	{
+		"en"	"Living Large"
+	}
+	"Maracas"
+	{
+		"en"	"Maracas"
+	}
+	"Pop Lock"
+	{
+		"en"	"Pop Lock"
+	}
+	"Star Power"
+	{
+		"en"	"Star Power"
+	}
+	"Robot"
+	{
+		"en"	"Robot"
+	}
+	"T-Rex"
+	{
+		"en"	"T-Rex"
+	}
+	"Reanimated"
+	{
+		"en"	"Reanimated"
+	}
+	"Twist"
+	{
+		"en"	"Twist"
+	}
+	"Warehouse"
+	{
+		"en"	"Warehouse"
+	}
+	"Wiggle"
+	{
+		"en"	"Wiggle"
+	}
+	"You're Awesome"
+	{
+		"en"	"You're Awesome"
+	}
+	"Macarena"
+	{
+		"en"	"Macarena"
+	}
+	"Peligrosa"
+	{
+		"en"	"Peligrosa"
+	}
+	"Havana"
+	{
+		"en"	"Havana"
+	}
+	"Humble"
+	{
+		"en"	"Humble"
+	}
+	"Toosie Slide"
+	{
+		"en"	"Toosie Slide"
+	}
+	"Smeeze"
+	{
+		"en"	"Smeeze"
+	}
+	"Song 2"
+	{
+		"en"	"Song 2"
+	}
+	"Take On Me"
+	{
+		"en"	"Take On Me"
+	}
+	"Swag Surfin'"
+	{
+		"en"	"Swag Surfin'"
+	}
+	"Billy Bounce"
+	{
+		"en"	"Billy Bounce"
+	}
+	"Jaywalking"
+	{
+		"en"	"Jaywalking"
+	}
+	"Get Funky"
+	{
+		"en"	"Get Funky"
+	}
+	"Electro Swing"
+	{
+		"en"	"Electro Swing"
+	}
+	"Wednesday's Dance"
+	{
+		"en"	"Wednesday's Dance"
+	}
+	"Mingle Game"
+	{
+		"en"	"Mingle Game"
+	}
+	"Dreamy Keys"
+	{
+		"en"	"Dreamy Keys"
+	}
+	"Lo-fi Headbang"
+	{
+		"en"	"Lo-fi Headbang"
+	}
+	"Deep Explorer"
+	{
+		"en"	"Deep Explorer"
+	}
+	"Empty Out Your Pockets"
+	{
+		"en"	"Empty Out Your Pockets"
+	}
+	"Oblivion"
+	{
+		"en"	"Oblivion"
+	}
+	"Old School"
+	{
+		"en"	"Old School"
+	}
+	"Scenario"
+	{
+		"en"	"Scenario"
+	}
+	"Buddy Holly"
+	{
+		"en"	"Buddy Holly"
+	}
+	"Please Please Please"
+	{
+		"en"	"Please Please Please"
+	}
+	"Social Climber"
+	{
+		"en"	"Social Climber"
+	}
+	"The Tylil Dance"
+	{
+		"en"	"The Tylil Dance"
+	}
+	"Two"
+	{
+		"en"	"Two"
+	}
+	"Disco (Surf Curse)"
+	{
+		"en"	"Disco (Surf Curse)"
+	}
+	"Pay it Off"
+	{
+		"en"	"Pay it Off"
+	}
+	"Keep Me Satisfied"
+	{
+		"en"	"Keep Me Satisfied"
+	}
+	"Widow's Pirouette"
+	{
+		"en"	"Widow's Pirouette"
+	}
+	"Pandemonium"
+	{
+		"en"	"Pandemonium"
+	}
+	"All Red"
+	{
+		"en"	"All Red"
+	}
+	"Everybody Loves Me"
+	{
+		"en"	"Everybody Loves Me"
+	}
+	"Dancery"
+	{
+		"en"	"Dancery"
+	}
+	"Statuesque"
+	{
+		"en"	"Statuesque"
+	}
+	"Hot Marat"
+	{
+		"en"	"Hot Marat"
+	}
+	"Caffeinated"
+	{
+		"en"	"Caffeinated"
+	}
+	"Peaceful Hips"
+	{
+		"en"	"Peaceful Hips"
+	}
+	"Firework"
+	{
+		"en"	"Firework"
+	}
+	"Sucker"
+	{
+		"en"	"Sucker"
+	}
+	"Crabby"
+	{
+		"en"	"Crabby"
+	}
+	"Socks"
+	{
+		"en"	"Socks"
+	}
+	"Liar"
+	{
+		"en"	"Liar"
+	}
+	"Let's Get It Started"
+	{
+		"en"	"Let's Get It Started"
+	}
+	"Starting Prance"
+	{
+		"en"	"Starting Prance"
+	}
+	"Sparrow Run"
+	{
+		"en"	"Sparrow Run"
+	}
+	"Kehlani"
+	{
+		"en"	"Kehlani"
+	}
+	"Stay Afloat"
+	{
+		"en"	"Stay Afloat"
+	}
+	"Just a Girl"
+	{
+		"en"	"Just a Girl"
+	}
+	"Search for Clues"
+	{
+		"en"	"Search for Clues"
+	}
+	"Crackdown"
+	{
+		"en"	"Crackdown"
+	}
+	"Bombastic"
+	{
+		"en"	"Bombastic"
+	}
+	"Pump up the Jam"
+	{
+		"en"	"Pump up the Jam"
+	}
+	"Neva Play"
+	{
+		"en"	"Neva Play"
+	}
+	"Buckle Up"
+	{
+		"en"	"Buckle Up"
+	}
+	"Assumptions"
+	{
+		"en"	"Assumptions"
+	}
+	"Jellyfish Jam"
+	{
+		"en"	"Jellyfish Jam"
+	}
+	"Maps"
+	{
+		"en"	"Maps"
+	}
+	"Marsh Walk"
+	{
+		"en"	"Marsh Walk"
+	}
+	"Touching The Sky"
+	{
+		"en"	"Touching The Sky"
+	}
+	"Leave The Door Open"
+	{
+		"en"	"Leave The Door Open"
+	}
+	"Paws & Claws"
+	{
+		"en"	"Paws & Claws"
+	}
+	"Too Sweet"
+	{
+		"en"	"Too Sweet"
+	}
+	"Revel"
+	{
+		"en"	"Revel"
+	}
+	"No Sweat"
+	{
+		"en"	"No Sweat"
+	}
+	"Nuthin But A G Thang"
+	{
+		"en"	"Nuthin But A G Thang"
+	}
+	"Swagger Strut"
+	{
+		"en"	"Swagger Strut"
+	}
+	"The Look"
+	{
+		"en"	"The Look"
+	}
+	"Mask Off"
+	{
+		"en"	"Mask Off"
+	}
+	"No Cure"
+	{
+		"en"	"No Cure"
+	}
+	"Mashed Potato"
+	{
+		"en"	"Mashed Potato"
+	}
+	"Options"
+	{
+		"en"	"Options"
+	}
+	"Stan's Jam"
+	{
+		"en"	"Stan's Jam"
+	}
+	"Nana Nana"
+	{
+		"en"	"Nana Nana"
+	}
+	"I Lied, I'm Sorry"
+	{
+		"en"	"I Lied, I'm Sorry"
+	}
+	"Tra La La"
+	{
+		"en"	"Tra La La"
+	}
+	"Fright Funk"
+	{
+		"en"	"Fright Funk"
+	}
+	"Crossbounce"
+	{
+		"en"	"Crossbounce"
+	}
+	"Overdrive"
+	{
+		"en"	"Overdrive"
+	}
+	"Smooth Slide"
+	{
+		"en"	"Smooth Slide"
+	}
+	"Bhangra Boogie"
+	{
+		"en"	"Bhangra Boogie"
+	}
+	"Lazer Blast"
+	{
+		"en"	"Lazer Blast"
+	}
+	"Soar Above"
+	{
+		"en"	"Soar Above"
+	}
+	"Outlaw"
+	{
+		"en"	"Outlaw"
+	}
+	"Roar"
+	{
+		"en"	"Roar"
+	}
+	"Hello Friend"
+	{
+		"en"	"Hello Friend"
+	}
+	"Tiniest Violin"
+	{
+		"en"	"Tiniest Violin"
+	}
+	"Standing Bow"
+	{
+		"en"	"Standing Bow"
+	}
+	"Regal Wave"
+	{
+		"en"	"Regal Wave"
+	}
+	"Oooohhh"
+	{
+		"en"	"Oooohhh"
+	}
+}

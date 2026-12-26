@@ -1,0 +1,12 @@
+# Normalize line endings to LF for text files (servers run on Linux)
+* text=auto eol=lf
+
+# Compiled plugin is binary
+*.smx binary
+
+# Models and sounds are binary
+*.mdl binary
+*.vvd binary
+*.vtx binary
+*.wav binary
+*.mp3 binary
