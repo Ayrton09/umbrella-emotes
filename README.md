@@ -2,6 +2,8 @@
 
 175 dances and gestures for Counter-Strike: Source, 152 of them with music or sound effects, seen in third person.
 
+[![Umbrella Emotes video](https://img.youtube.com/vi/fNTiEtyOzMQ/hqdefault.jpg)](https://www.youtube.com/watch?v=fNTiEtyOzMQ)
+
 - 134 dances and 41 gestures. The model uses the proportions of the Counter-Strike: Source characters, so bodies are not stretched while dancing.
 - Looping dances run at the speed of their music, except Electro Shuffle and Eastern Bloc. The music plays from the dancer, fades with distance, and each player can mute it.
 - Third person camera that follows the mouse. The weapon and the crosshair are hidden while dancing.
