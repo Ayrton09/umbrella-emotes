@@ -21,4 +21,4 @@ When updating from 1.0.0 the config is kept. `umbrella_emotes.mdl`, `.vvd` and `
 
 - Requires SourceMod 1.12 or newer. Counter-Strike: Source only.
 - Built against SourceMod 1.12.0-git7265.
-- The new dances come from [[ActMod] ounii's Fortnite Emote Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3798138855) by ounii, with permission of the author. The music and the dances belong to Epic Games.
+- The new dances come from [[ActMod] ounii's Fortnite Emote Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3798138855) by ounii. The music and the dances belong to Epic Games.

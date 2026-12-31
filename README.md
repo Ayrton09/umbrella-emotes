@@ -67,7 +67,7 @@ sm_emotes_maps ""
 
 ## Credits
 
-Based on Fortnite Emotes Extended by Kodua, Franc1sco franug, TheBO$$ and Foxhound. Another 91 come from [[ActMod] More Emotes Fortnite](https://steamcommunity.com/sharedfiles/filedetails/?id=3567487307) by AhmedMake400, with permission of the author, and the last 79 of the list from [[ActMod] ounii's Fortnite Emote Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3798138855) by ounii, with permission of the author. The music and the dances belong to Epic Games.
+Based on Fortnite Emotes Extended by Kodua, Franc1sco franug, TheBO$$ and Foxhound. Another 91 come from [[ActMod] More Emotes Fortnite](https://steamcommunity.com/sharedfiles/filedetails/?id=3567487307) by AhmedMake400, with permission of the author, and the last 79 of the list from [[ActMod] ounii's Fortnite Emote Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3798138855) by ounii. The music and the dances belong to Epic Games.
 
 ## License
 
