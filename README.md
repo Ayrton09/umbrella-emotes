@@ -1,10 +1,10 @@
 # Umbrella Emotes
 
-175 dances and gestures for Counter-Strike: Source, 152 of them with music or sound effects, seen in third person.
+254 dances and gestures for Counter-Strike: Source, 231 of them with music or sound effects, seen in third person.
 
 [![Umbrella Emotes video](https://img.youtube.com/vi/fNTiEtyOzMQ/hqdefault.jpg)](https://www.youtube.com/watch?v=fNTiEtyOzMQ)
 
-- 134 dances and 41 gestures. The model uses the proportions of the Counter-Strike: Source characters, so bodies are not stretched while dancing.
+- 213 dances and 41 gestures. The model uses the proportions of the Counter-Strike: Source characters, so bodies are not stretched while dancing.
 - Looping dances run at the speed of their music, except Electro Shuffle and Eastern Bloc. The music plays from the dancer, fades with distance, and each player can mute it.
 - Third person camera that follows the mouse. The weapon and the crosshair are hidden while dancing.
 - Jumping, ducking, shooting, reloading, using, buying, dropping the weapon or taking damage stops the dance, and so does a new round. The player stays where he was, with everything as before.
@@ -15,7 +15,7 @@ Counter-Strike: Source only.
 
 ## Installation
 
-Extract the zip into the `cstrike/` folder and change map with the server empty. If the server uses a FastDL, also upload the `models/umbrella_emotes` and `sound/umbrella_emotes` folders to it. Players download about 65 MB the first time, or 53 MB with the compressed files of a FastDL.
+Extract the zip into the `cstrike/` folder and change map with the server empty. If the server uses a FastDL, also upload the `models/umbrella_emotes` and `sound/umbrella_emotes` folders to it. Players download about 110 MB the first time, or 90 MB with the compressed files of a FastDL.
 
 The config is created at `cfg/sourcemod/umbrella_emotes.cfg`.
 
@@ -40,6 +40,7 @@ Remove Fortnite Emotes Extended first: both plugins use the same commands. Plugi
 | `sm_emotes_soundvolume` | `0.4` | Volume, from `0.0` to `1.0`. |
 | `sm_emotes_soundlevel` | `75` | How far the music is heard, in decibels, from `50` to `100`. Higher = farther. |
 | `sm_emotes_camera_height` | `56` | Height of the camera above the floor. |
+| `sm_emotes_restore_view` | `1` | After a dance the player looks again where he was looking when it started. `0` = he looks where he left the camera. A teleport during the dance keeps its own direction. |
 | `sm_emotes_admin_flag_menu` | empty | Admin flags needed for gestures. Empty = everyone. |
 | `sm_dances_admin_flag_menu` | empty | Admin flags needed for dances. Empty = everyone. |
 
@@ -66,7 +67,7 @@ sm_emotes_maps ""
 
 ## Credits
 
-Based on Fortnite Emotes Extended by Kodua, Franc1sco franug, TheBO$$ and Foxhound. The last 91 of the list come from [[ActMod] More Emotes Fortnite](https://steamcommunity.com/sharedfiles/filedetails/?id=3567487307) by AhmedMake400, with permission of the author. The music and the dances belong to Epic Games.
+Based on Fortnite Emotes Extended by Kodua, Franc1sco franug, TheBO$$ and Foxhound. Another 91 come from [[ActMod] More Emotes Fortnite](https://steamcommunity.com/sharedfiles/filedetails/?id=3567487307) by AhmedMake400, with permission of the author, and the last 79 of the list from [[ActMod] ounii's Fortnite Emote Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3798138855) by ounii, with permission of the author. The music and the dances belong to Epic Games.
 
 ## License
 

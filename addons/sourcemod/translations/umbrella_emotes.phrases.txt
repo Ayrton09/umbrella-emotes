@@ -815,4 +815,320 @@
 	{
 		"en"	"Oooohhh"
 	}
+	"12 to 12"
+	{
+		"en"	"12 to 12"
+	}
+	"360"
+	{
+		"en"	"360"
+	}
+	"A Tear In Space (Airlock)"
+	{
+		"en"	"A Tear In Space (Airlock)"
+	}
+	"Aperture"
+	{
+		"en"	"Aperture"
+	}
+	"BAD"
+	{
+		"en"	"BAD"
+	}
+	"Baila!"
+	{
+		"en"	"Baila!"
+	}
+	"Barbaras Rhabarberbar"
+	{
+		"en"	"Barbaras Rhabarberbar"
+	}
+	"Bazooka"
+	{
+		"en"	"Bazooka"
+	}
+	"Bed Chem"
+	{
+		"en"	"Bed Chem"
+	}
+	"BIG FEELING"
+	{
+		"en"	"BIG FEELING"
+	}
+	"Blah Blah Blah"
+	{
+		"en"	"Blah Blah Blah"
+	}
+	"Bouncy"
+	{
+		"en"	"Bouncy"
+	}
+	"Bratty"
+	{
+		"en"	"Bratty"
+	}
+	"Burning Bridges"
+	{
+		"en"	"Burning Bridges"
+	}
+	"Chase Me Down"
+	{
+		"en"	"Chase Me Down"
+	}
+	"Cicada"
+	{
+		"en"	"Cicada"
+	}
+	"cliché"
+	{
+		"en"	"cliché"
+	}
+	"COMË N GO"
+	{
+		"en"	"COMË N GO"
+	}
+	"Cry For Me"
+	{
+		"en"	"Cry For Me"
+	}
+	"Dancin' Domino"
+	{
+		"en"	"Dancin' Domino"
+	}
+	"Destroy Me"
+	{
+		"en"	"Destroy Me"
+	}
+	"Down"
+	{
+		"en"	"Down"
+	}
+	"Dracula"
+	{
+		"en"	"Dracula"
+	}
+	"earthquake"
+	{
+		"en"	"earthquake"
+	}
+	"FaSHioN"
+	{
+		"en"	"FaSHioN"
+	}
+	"Gabriela"
+	{
+		"en"	"Gabriela"
+	}
+	"Gnarly"
+	{
+		"en"	"Gnarly"
+	}
+	"GO!"
+	{
+		"en"	"GO!"
+	}
+	"Good Luck, Babe!"
+	{
+		"en"	"Good Luck, Babe!"
+	}
+	"Hips Don't Lie"
+	{
+		"en"	"Hips Don't Lie"
+	}
+	"I'm So ATL"
+	{
+		"en"	"I'm So ATL"
+	}
+	"Independence"
+	{
+		"en"	"Independence"
+	}
+	"It's Me"
+	{
+		"en"	"It's Me"
+	}
+	"It's True"
+	{
+		"en"	"It's True"
+	}
+	"Jump"
+	{
+		"en"	"Jump"
+	}
+	"KGB"
+	{
+		"en"	"KGB"
+	}
+	"Let's Go Back"
+	{
+		"en"	"Let's Go Back"
+	}
+	"like JENNIE"
+	{
+		"en"	"like JENNIE"
+	}
+	"Love Me Not"
+	{
+		"en"	"Love Me Not"
+	}
+	"Lover Girl"
+	{
+		"en"	"Lover Girl"
+	}
+	"Lush Life"
+	{
+		"en"	"Lush Life"
+	}
+	"Luxe 'Fit"
+	{
+		"en"	"Luxe 'Fit"
+	}
+	"Man I Need"
+	{
+		"en"	"Man I Need"
+	}
+	"Mantra"
+	{
+		"en"	"Mantra"
+	}
+	"Me Rehúso"
+	{
+		"en"	"Me Rehúso"
+	}
+	"Mind Reader"
+	{
+		"en"	"Mind Reader"
+	}
+	"Mona Lisa"
+	{
+		"en"	"Mona Lisa"
+	}
+	"Moongazer"
+	{
+		"en"	"Moongazer"
+	}
+	"Moving Like Berney"
+	{
+		"en"	"Moving Like Berney"
+	}
+	"Mr. Brightside"
+	{
+		"en"	"Mr. Brightside"
+	}
+	"No Money"
+	{
+		"en"	"No Money"
+	}
+	"Passinho do Jamal"
+	{
+		"en"	"Passinho do Jamal"
+	}
+	"Push 2 Start"
+	{
+		"en"	"Push 2 Start"
+	}
+	"Rebellious"
+	{
+		"en"	"Rebellious"
+	}
+	"REDRED"
+	{
+		"en"	"REDRED"
+	}
+	"Riches"
+	{
+		"en"	"Riches"
+	}
+	"RIOT (Rowdy Pipe'n)"
+	{
+		"en"	"RIOT (Rowdy Pipe'n)"
+	}
+	"Royals"
+	{
+		"en"	"Royals"
+	}
+	"Shape Up"
+	{
+		"en"	"Shape Up"
+	}
+	"SHE DID IT AGAIN"
+	{
+		"en"	"SHE DID IT AGAIN"
+	}
+	"She Is the Boss"
+	{
+		"en"	"She Is the Boss"
+	}
+	"Side Step"
+	{
+		"en"	"Side Step"
+	}
+	"Skibidi"
+	{
+		"en"	"Skibidi"
+	}
+	"Skyward"
+	{
+		"en"	"Skyward"
+	}
+	"Smitten"
+	{
+		"en"	"Smitten"
+	}
+	"Somebody That I Used To Know"
+	{
+		"en"	"Somebody That I Used To Know"
+	}
+	"Spend Dat"
+	{
+		"en"	"Spend Dat"
+	}
+	"Supermarket"
+	{
+		"en"	"Supermarket"
+	}
+	"São Paulo"
+	{
+		"en"	"São Paulo"
+	}
+	"Texas Primadonna"
+	{
+		"en"	"Texas Primadonna"
+	}
+	"TiK ToK"
+	{
+		"en"	"TiK ToK"
+	}
+	"Tá OK"
+	{
+		"en"	"Tá OK"
+	}
+	"What You Is"
+	{
+		"en"	"What You Is"
+	}
+	"What You Saying"
+	{
+		"en"	"What You Saying"
+	}
+	"X"
+	{
+		"en"	"X"
+	}
+	"XO (Only If You Say Yes)"
+	{
+		"en"	"XO (Only If You Say Yes)"
+	}
+	"XO Tour Llif3"
+	{
+		"en"	"XO Tour Llif3"
+	}
+	"Yes Baby"
+	{
+		"en"	"Yes Baby"
+	}
+	"Hurt Knee"
+	{
+		"en"	"Hurt Knee"
+	}
 }

@@ -12,9 +12,9 @@
 #include <adminmenu>
 #define REQUIRE_PLUGIN
 
-#define PLUGIN_VERSION "1.0.0"
+#define PLUGIN_VERSION "1.1.0"
 
-#define MODEL "models/umbrella_emotes/umbrella_emotes.mdl"
+#define MODEL "models/umbrella_emotes/umbrella_emotes_v110.mdl"
 #define SOUND_DIR "umbrella_emotes/"
 #define SOUND_CHANNEL SNDCHAN_STATIC
 
@@ -88,6 +88,7 @@ ConVar g_cvSounds;
 ConVar g_cvVolume;
 ConVar g_cvSoundLevel;
 ConVar g_cvCameraHeight;
+ConVar g_cvRestoreView;
 ConVar g_cvGestureFlag;
 ConVar g_cvDanceFlag;
 ConVar g_cvForceCamera;
@@ -138,6 +139,9 @@ int g_iCameraTarget[MAXPLAYERS + 1];	// Reference, or 0 or -1 as they are
 int g_iCameraDraw[MAXPLAYERS + 1];
 int g_iCameraFov[MAXPLAYERS + 1];
 int g_iLastFov[MAXPLAYERS + 1];
+float g_vView[MAXPLAYERS + 1][3];	// Where he was looking before the dance
+bool g_bView[MAXPLAYERS + 1];	// It has to be given back
+bool g_bChanging[MAXPLAYERS + 1];	// Another dance starts right after this one: the camera stays where it is
 float g_vOrigin[MAXPLAYERS + 1][3];
 float g_vGround[MAXPLAYERS + 1][3];
 float g_vGroundAngles[MAXPLAYERS + 1][3];
@@ -189,6 +193,7 @@ public void OnPluginStart()
 	g_cvVolume = CreateConVar("sm_emotes_soundvolume", "0.4", "Volume of the music and sounds.", _, true, 0.0, true, 1.0);
 	g_cvSoundLevel = CreateConVar("sm_emotes_soundlevel", "75", "How far the music and sounds are heard, in decibels. Higher = farther. 60 = only very close.", _, true, 50.0, true, 100.0);
 	g_cvCameraHeight = CreateConVar("sm_emotes_camera_height", "56", "Height of the third person camera above the floor.", _, true, 16.0, true, 104.0);
+	g_cvRestoreView = CreateConVar("sm_emotes_restore_view", "1", "After a dance the player looks again where he was looking when it started. 0 = he looks where he left the camera.", _, true, 0.0, true, 1.0);
 	g_cvGestureFlag = CreateConVar("sm_emotes_admin_flag_menu", "", "Admin flags needed for gestures. Empty = everyone.");
 	g_cvDanceFlag = CreateConVar("sm_dances_admin_flag_menu", "", "Admin flags needed for dances. Empty = everyone.");
 	// Outlives the plugin: tells the next load who was dancing when it was unloaded.
@@ -297,7 +302,7 @@ public void OnConfigsExecuted()
 		return;
 	}
 
-	static const char modelFiles[][] = { MODEL, "models/umbrella_emotes/umbrella_emotes.vvd", "models/umbrella_emotes/umbrella_emotes.dx90.vtx" };
+	static const char modelFiles[][] = { MODEL, "models/umbrella_emotes/umbrella_emotes_v110.vvd", "models/umbrella_emotes/umbrella_emotes_v110.dx90.vtx" };
 	for (int i = 0; i < sizeof(modelFiles); i++)
 	{
 		if (!FileExists(modelFiles[i], true))
@@ -508,6 +513,7 @@ Action Timer_NoCookies(Handle timer, int userid)
 public void OnClientDisconnect(int client)
 {
 	StopDance(client);
+	g_bView[client] = false;
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -554,7 +560,9 @@ StartResult StartDance(int client, int emote, bool forced = false)
 		return Start_Failed;
 	}
 
+	g_bChanging[client] = true;
 	StopDance(client);
+	g_bChanging[client] = false;
 	if (!IsClientInGame(client) || g_iEmote[client] != -1)
 	{
 		RemoveEntity(prop);
@@ -563,12 +571,14 @@ StartResult StartDance(int client, int emote, bool forced = false)
 	if ((result = CanStart(client, forced)) != Start_Ok)
 	{
 		RemoveEntity(prop);
+		RestoreView(client);
 		return result;
 	}
 
 	// Another plugin can also delete it when the previous dance ends.
 	if (IsBeingDeleted(prop))
 	{
+		RestoreView(client);
 		return Start_Failed;
 	}
 
@@ -592,6 +602,7 @@ StartResult StartDance(int client, int emote, bool forced = false)
 		GetEntPropVector(g_iGround[client], Prop_Data, "m_angAbsRotation", g_vGroundAngles[client]);
 	}
 
+	SaveView(client);
 	SaveCamera(client);
 	CancelWeaponAction(client);
 	AttachPlayer(client, prop);
@@ -628,7 +639,12 @@ int CreateProp(int client, int emote)
 
 	float origin[3], angles[3];
 	GetClientAbsOrigin(client, origin);
-	GetClientEyeAngles(client, angles);
+	GetView(client, angles);
+	if (g_bView[client] && g_cvRestoreView.BoolValue && !WasMoved(client))
+	{
+		// From one dance to another he keeps facing the same way, wherever the camera is.
+		angles = g_vView[client];
+	}
 	angles[0] = 0.0;
 	angles[2] = 0.0;
 
@@ -866,6 +882,31 @@ void RestoreCamera(int client)
 	SetEntProp(client, Prop_Send, "m_iObserverMode", g_iCameraMode[client]);
 	SetEntProp(client, Prop_Send, "m_bDrawViewmodel", g_iCameraDraw[client]);
 	SetEntProp(client, Prop_Send, "m_iFOV", g_iCameraFov[client]);
+}
+
+// The eye angles of a dancer have those of the prop added.
+void GetView(int client, float angles[3])
+{
+	GetEntPropVector(client, Prop_Data, "v_angle", angles);
+}
+
+// During the dance the mouse turns the camera, and the game takes it as the view of the player.
+void SaveView(int client)
+{
+	if (!g_bView[client])
+	{
+		GetView(client, g_vView[client]);
+		g_bView[client] = true;
+	}
+}
+
+void RestoreView(int client)
+{
+	if (g_bView[client] && g_cvRestoreView.BoolValue && IsPlayerAlive(client))
+	{
+		TeleportEntity(client, NULL_VECTOR, g_vView[client], NULL_VECTOR);
+	}
+	g_bView[client] = false;
 }
 
 void StartCamera(int client)
@@ -1321,6 +1362,11 @@ public Action OnPlayerRunCmd(int client, int &buttons, int &impulse, float vel[3
 	if (buttons & STOP_BUTTONS & ~g_iHeld[client])
 	{
 		StopDance(client);
+		if (g_cvRestoreView.BoolValue)
+		{
+			// This command still has the angles of the camera.
+			GetClientEyeAngles(client, angles);
+		}
 	}
 	buttons &= ~STOP_BUTTONS;
 	weapon = 0;
@@ -1459,9 +1505,20 @@ void ReleasePlayer(int client)
 				SetEntityMoveType(client, MOVETYPE_WALK);
 			}
 			RestoreCamera(client);
+
+			// Whoever teleports him also decides where he looks.
+			if (moved)
+			{
+				g_bView[client] = false;
+			}
+			else if (!g_bChanging[client])
+			{
+				RestoreView(client);
+			}
 		}
 		else
 		{
+			g_bView[client] = false;
 			SetEntProp(client, Prop_Send, "m_bDrawViewmodel", 1);
 		}
 		if (!IsFakeClient(client))
@@ -1742,16 +1799,18 @@ bool CanUse(int client, bool gesture)
 
 bool IsGesture(int emote)
 {
-	return emote < GESTURE_COUNT || emote >= EMOTE_LAST_GESTURES;
+	return emote < GESTURE_COUNT || (emote >= EMOTE_LAST_GESTURES && emote < EMOTE_LAST_DANCES);
 }
 
 int GetRandomEmote(bool gesture)
 {
+	int lastGestures = EMOTE_LAST_DANCES - EMOTE_LAST_GESTURES;
 	if (!gesture)
 	{
-		return GetRandomInt(GESTURE_COUNT, EMOTE_LAST_GESTURES - 1);
+		int dance = GetRandomInt(GESTURE_COUNT, EMOTE_COUNT - lastGestures - 1);
+		return dance < EMOTE_LAST_GESTURES ? dance : dance + lastGestures;
 	}
-	int emote = GetRandomInt(0, GESTURE_COUNT + EMOTE_COUNT - EMOTE_LAST_GESTURES - 1);
+	int emote = GetRandomInt(0, GESTURE_COUNT + lastGestures - 1);
 	return emote < GESTURE_COUNT ? emote : emote - GESTURE_COUNT + EMOTE_LAST_GESTURES;
 }
 
